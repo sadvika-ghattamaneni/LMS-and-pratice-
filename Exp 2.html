@@ -1,0 +1,55 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+    <head>     
+        <meta charset="UTF-8">    
+         <meta name="viewport" content="width=device-width, initial-scale=1.0">     
+         <title>Hospital Appointment Form</title>     
+         <link rel="stylesheet" href="style2.css">
+         </head> <body bgcolor="lightcyan">  
+            <div class="container">      
+                <header>         
+                    <h1> ABC Hospital</h1>     
+                        <p>Your Health, Our Priority </p>   
+                      </header>  
+                          <main>   
+                                  <section class="appointment">  
+                                   <h2>Book Your Appointment</h2>
+                                 <p>Fill in your details below</p>            
+                 <form>        
+                     <label for="name">Patient Name</label>      
+                        <input type="text" id="name"placeholder="Enter your name" required>
+                        <br><br>                  
+                <label for="email">Email Address</label>     
+                <input type="email" id="email" placeholder="Enter your email" required>         
+             <br><br>    
+             <label for="phone">Phone Number</label>        
+               <input type="tel" id="phone"                     
+                  pattern="[0-9]{10}"  maxlength="10" placeholder="Enter 10 digit number" required>       
+                <br><br> 
+     <label for="age">Age</label> 
+      <input type="number" id="age"  min="1" max="120" placeholder="Enter your age" required>
+       <br><br>  
+       <label for="department">Select Department</label> 
+        <select id="department" required>
+                <option value="">Choose Department</option> 
+                 <option>Cardiology</option> 
+                  <option>Neurology</option>
+                    <option>Orthopedics</option> 
+                     <option>Dermatology</option>
+                    </select> 
+                    <br><br>                  
+        <label for="date">Appointment Date</label>  
+         <input type="date" id="date" required>    
+          <br><br>    
+          <label for="message">Your Message</label> 
+             <textarea id="message"  placeholder="Describe your concern"></textarea>
+              <br><br>
+                <button type="submit">Book Appointment </button> </form>     
+                </section>  
+               </main>    
+                 <footer>      
+                       <p>© 2026 ABC Hospital | All Rights Reserved</p>  
+                       </footer>
+                      </div>
+                      </body> 
+         </html>       

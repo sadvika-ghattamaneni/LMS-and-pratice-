@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Food Delivery System</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1 {
+            color: darkgreen;
+        }
+
+        button {
+            background-color: green;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: darkgreen;
+        }
+
+        .restaurant {
+            background-color: white;
+            margin: 15px auto;
+            padding: 15px;
+            width: 60%;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px gray;
+        }
+
+        .restaurant h3 {
+            color: darkgreen;
+        }
+
+        #error {
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Online Food Delivery System</h1>
+
+    <button onclick="loadRestaurants()">
+        Load Restaurants
+    </button>
+
+    <h2>Available Restaurants</h2>
+
+    <div id="restaurantList"></div>
+
+    <p id="error"></p>
+
+    <script>
+async function loadRestaurants() {
+
+    const restaurantList = document.getElementById("restaurantList");
+    const errorMessage = document.getElementById("error");
+
+    try {
+        // Fetch restaurant details from JSON file
+        const response = await fetch("Exp6.json");
+
+        // Check whether the response is successful
+        if (!response.ok) {
+            throw new Error("Failed to fetch restaurant data");
+        }
+
+        // Convert response into JSON format
+        const restaurants = await response.json();
+
+        // Clear previous restaurant details
+        restaurantList.innerHTML = "";
+        errorMessage.innerHTML = "";
+
+        // Display restaurant details dynamically
+        restaurants.forEach(restaurant => {
+
+            const div = document.createElement("div");
+            div.className = "restaurant";
+
+            div.innerHTML = `
+                <h3>${restaurant.name}</h3>
+                <p><b>Food Category:</b> ${restaurant.category}</p>
+                <p><b>Location:</b> ${restaurant.location}</p>
+            `;
+
+            restaurantList.appendChild(div);
+        });
+
+    } catch (error) {
+
+        // Handle errors
+        restaurantList.innerHTML = "";
+        errorMessage.innerHTML =
+            "Error loading restaurants: " + error.message;
+
+        console.error(error);
+    }
+}</script>
+
+</body>
+</html>

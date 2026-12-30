@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    
+
+    <title>Student Activity Management Portal</title>
+
+    <link rel="stylesheet" href="style1.css">
+  
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>University Activity Portal</h1>
+       
+        <!-- NAVIGATION -->
+        <nav aria-label="Main navigation">  
+        </nav>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main id="home">
+
+        <!-- INTRODUCTION -->
+        <section aria-labelledby="welcome-heading">
+            <h2 id="welcome-heading">
+                Welcome to Student Activities!
+            </h2>
+        </section>
+
+        <!-- EVENTS SECTION -->
+        <section id="events" aria-labelledby="events-heading">
+
+            <h2 id="events-heading">Upcoming Events</h2>
+
+            <article>
+                <h3>Technical Symposium</h3>
+                <p>Date: 25 November 2026</p>
+                <a href="#register">Register for this event</a>
+            </article>
+
+            <article>
+                <h3>Sports Day</h3>
+                <p>Date: 30 November 2026</p>        
+                <a href="#register">Register for this event</a>
+            </article>
+
+            <article>
+                <h3>Cultural Fest</h3>
+                <p>Date: 5 December 2026</p>
+                <a href="#register">Register for this event</a>
+            </article>
+
+        </section>
+
+        
+
+        <!-- ASIDE -->
+        <aside aria-labelledby="notice-heading">
+            <h2 id="notice-heading">Important Notice</h2>
+            <p>
+                Students must complete registration before
+                the respective event deadlines.
+            </p>
+        </aside>
+
+        <!-- REGISTRATION FORM -->
+        <section id="register"
+                 aria-labelledby="register-heading">
+
+            <h2 id="register-heading">
+                Student Event Registration
+            </h2>
+
+            <form action="#" method="post">
+
+                <!-- TEXT FIELDS -->
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <label for="name">Full Name:</label>
+                    <input type="text"
+                           id="name"
+                           name="name"
+                           placeholder="Enter your name"
+                          required>
+
+                    <label for="email">Email Address:</label>
+                    <input type="email"
+                           id="email"
+                           name="email"
+                           placeholder="Enter your email"
+                          required>
+
+                    <label for="roll">Student ID:</label>
+                    <input type="text"
+                           id="roll"
+                           name="roll"
+                           placeholder="Enter student ID"
+                           required>
+
+                    <label for="department">Department:</label>
+                    <select id="department"
+                            name="department"
+                            required>
+                        <option value="">Select Department</option>
+                        <option value="CSE">Computer Science</option>
+                        <option value="ECE">Electronics</option>
+                        <option value="EEE">Electrical</option>
+                        <option value="MECH">Mechanical</option>
+                        <option value="CIVIL">Civil</option>
+                    </select>
+                </fieldset>
+
+                <!-- RADIO BUTTONS -->
+                <fieldset>
+                    <legend>Year of Study</legend>
+
+                    <label>
+                        <input type="radio"
+                               name="year"
+                               value="1"
+                               required>
+                        First Year
+                    </label>
+
+                    <label>
+                        <input type="radio"
+                               name="year"
+                               value="2">
+                        Second Year
+                    </label>
+
+                    <label>
+                        <input type="radio"
+                               name="year"
+                               value="3">
+                        Third Year
+                    </label>
+
+                    <label>
+                        <input type="radio"
+                               name="year"
+                               value="4">
+                        Fourth Year
+                    </label>
+                </fieldset>
+
+                <!-- EVENT DROPDOWN -->
+                <fieldset>
+                    <legend>Event Selection</legend>
+
+                    <label for="event">
+                        Choose an Event:
+                    </label>
+
+                    <select id="event"
+                            name="event"
+                            required>
+                        <option value="">Select an Event</option>
+                        <option value="symposium">
+                            Technical Symposium
+                        </option>
+                        <option value="sports">
+                            Sports Day
+                        </option>
+                        <option value="cultural">
+                            Cultural Fest
+                        </option>
+                    </select>
+                </fieldset>
+
+                <!-- CHECKBOXES -->
+                <fieldset>
+                    <legend>Areas of Interest</legend>
+
+                    <label>
+                        <input type="checkbox"
+                               name="interest"
+                               value="technology">
+                        Technology
+                    </label>
+
+                    <label>
+                        <input type="checkbox"
+                               name="interest"
+                               value="sports">
+                        Sports
+                    </label>
+
+                    <label>
+                        <input type="checkbox"
+                               name="interest"
+                               value="music">
+                        Music
+                    </label>
+
+                    <label>
+                        <input type="checkbox"
+                               name="interest"
+                               value="dance">
+                        Dance
+                    </label>
+                </fieldset>
+
+                <!-- TEXTAREA -->
+                <fieldset>
+                    <legend>Additional Information</legend>
+
+                    <label for="message">
+                        Why do you want to participate?
+                    </label>
+
+                    <textarea id="message"
+                              name="message"
+                              rows="5"
+                              placeholder="Write your message...">
+                    </textarea>
+                </fieldset>
+
+                <!-- SUBMIT -->
+                <button type="submit">
+                    Submit Registration
+                </button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 University Activity Portal.</p>
+        <p>All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
