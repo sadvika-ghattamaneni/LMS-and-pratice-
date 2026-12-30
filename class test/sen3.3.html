@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+            body { font-family: Arial; }
+            .card { display: inline-block; width: 90px; margin: 8px; padding: 12px;
+            background-color: #e0f2fe; border-radius: 8px; text-align: center; }
+            #status { color: red; }
+ </style>
+</head>
+<body>
+    <h2>Wether dashboard</h2>
+
+
+    <input type="text" id="city" value="chennai">
+    <button onclick="return load()">Get forecast</button>
+
+    <p id = "status"></p>
+    <div id = "cards"></div>
+
+    <script> 
+        async function load(){
+      
+        var status = document.getElementById("status");
+         var box = document.getElementById("cards");
+        status.innerHTML = "Loading...";
+
+    try {
+        let response = await fetch("wether.json");
+                    if (!response.ok) {
+                    throw new Error("Server error " + response.status);
+                    }
+            let data = await response.json();
+                    box.innerHTML = data.forecast.map(function (f) {
+                             return "<div class='card'><h3>" + f.day + "</h3><p>" + f.temp + " C</p></div>";
+                        }).join("");
+            status.innerHTML = "";
+    }
+ catch (error) {
+ box.innerHTML = "";
+ status.innerHTML = "Could not load . Please try again.";
+ }
+ finally {
+ console.log("Request finished");
+ }
+ }
+         
+        
+    </script>
+</body>
+</html>

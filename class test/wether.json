@@ -1,0 +1,8 @@
+{
+ "city": "Chennai",
+ "forecast": [
+ { "day": "Mon", "temp": 32 },
+ { "day": "Tue", "temp": 30 },
+ { "day": "Wed", "temp": 29 }
+ ]
+}

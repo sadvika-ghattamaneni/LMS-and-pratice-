@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+     <h1>Shopping cart</h1>
+    <p id="names">Item names list :</p>
+    <p id="acc"> accessories :</p>
+    <p id="total">total with 18% GST :</p>
+
+    <script>
+        const cart =[
+            {name:"Mouse",price:500,qty:2,category:"accessory"},
+            {name:"Keyboard",price:1200,qty:1,category:"accessory"},
+            {name:"Monitor",price:9000,qty:1,category:"display"}
+        ];
+
+        let names = cart.map(item => item.name);
+        document.getElementById("names").innerHTML = names.join(",");
+
+        let access = cart.filter(item => item.category=="accessory");
+        let output = "";
+        access.forEach(item => {output += item.name + " - " + item.price + " x " + item.qty + "<br>"});
+        document.getElementById("acc").innerHTML= output;
+
+        let sub = cart.reduce((sum,item)=>sum+item.price*item.qty , 0);
+        let total = sub*1.18;
+        document.getElementById("total").innerHTML = total;
+                    
+    </script> 
+</body>
+</html>

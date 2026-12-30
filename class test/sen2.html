@@ -1,0 +1,70 @@
+<!DOCTYPE HTML>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>train timetable</title>
+        <style>
+            table {
+                border-collapse: collapse;
+                width: 100%;
+                 text-align: center;
+            }
+
+            th, td {
+                border: 1px solid black;
+                padding: 8px;
+               
+            }
+            caption {
+                font-weight: bold;
+                margin-bottom: 10px;
+            }
+            </style>
+    </head>
+
+    <body>
+        <h1>train timetable</h1>
+        <table>
+            <caption> weekly train timetable</caption>
+
+            <thead>
+                <tr>
+                    <th rowspan="2">Train</th>
+                    <th colspan="2">Timings</th>
+                    <th rowspan="2">Days</th>
+                </tr>
+                <tr>
+                    <th>Departure</th>
+                    <th>Arrival</th>
+                </tr>
+
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Rajdhani Express</td>
+                    <td>06:00</td>
+                    <td>12:00</td>
+                    <td rowspan="2">Daily</td>
+                </tr>
+
+                <tr>
+                    <td>Shatabdi Express</td>
+                    <td>07:00</td>
+                    <td>13:00</td>
+                </tr>
+            </tbody>
+
+            <tfoot>
+                <tr>
+                    <td colspan="4">All timings are in IST</td>
+                </tr>
+            </tfoot>
+
+        </table>
+
+       
+
+        <p><a href="index.html">Back to Home</a></p>
+    </body>
+</html>
